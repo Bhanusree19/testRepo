@@ -1,0 +1,58 @@
+@font-face {
+  font-family: 'SF Pro';
+  src: local('SF Pro Regular'), local('SFPro-Regular'), local('SF Pro Display Regular'), local('SFProDisplay-Regular'), url('https://www.apple.com/wss/fonts/SF-Pro-Display/v3/sf-pro-display_regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SF Pro';
+  src: local('SF Pro Medium'), local('SFPro-Medium'), local('SF Pro Display Medium'), local('SFProDisplay-Medium'), url('https://www.apple.com/wss/fonts/SF-Pro-Display/v3/sf-pro-display_medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SF Pro';
+  src: local('SF Pro Bold'), local('SFPro-Bold'), local('SF Pro Display Bold'), local('SFProDisplay-Bold'), url('https://www.apple.com/wss/fonts/SF-Pro-Display/v3/sf-pro-display_bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+:root { font-family: 'SF Pro', -apple-system, BlinkMacSystemFont, sans-serif; color: #000; background: #fff; font-synthesis: none; --primary: #1e90ff; --field: #e5f4fe; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; }
+p, h1 { margin: 0; }
+.login-screen { width: 100%; max-width: 402px; min-height: 874px; margin-inline: auto; background: #fff; overflow: hidden; }
+.content, .login-content { min-height: 877px; }
+.login-content { display: flex; flex-direction: column; position: relative; padding-top: 221px; }
+.auth-background { position: absolute; inset: 0; background: #fff; z-index: 0; pointer-events: none; }
+.login-content > :not(.auth-background) { position: relative; }
+h1 { margin-left: 41px; width: 368px; height: 62px; font-size: 45px; font-weight: 700; line-height: 62px; letter-spacing: 0; white-space: nowrap; }
+.intro { margin: 5px 0 0 48px; width: 323px; height: 44px; font-size: 24px; font-weight: 510; line-height: 22px; }
+.login-form { display: flex; flex-direction: column; width: calc(100% - 94px); margin: 75px 0 0 47px; }
+.auth-field, .field-surface { width: 100%; height: 56px; }
+.field-surface { display: grid; border-radius: 10px; background: var(--field); }
+.field-surface input, .field-label { grid-area: 1 / 1; }
+.field-surface input { min-width: 0; width: 100%; height: 56px; border: 0; border-radius: 10px; padding: 19px 7px 17.91px; color: #000; background: transparent; font-size: 16px; font-weight: 510; line-height: 19.09px; }
+.field-label { align-self: start; margin: 19px 0 0 7px; width: 81px; height: 26px; font-size: 16px; font-weight: 510; line-height: 26px; cursor: text; }
+.field-label.has-value { opacity: 0; pointer-events: none; }
+.password-field { margin-top: 15px; margin-left: 1px; }
+.forgot-password { margin: 15px 0 0 128px; width: 183px; height: 23px; color: var(--primary); font-size: 16px; font-weight: 510; line-height: 23px; white-space: nowrap; }
+.login-button-instance { margin-top: 52px; height: 56px; }
+.login-button { width: 100%; height: 56px; display: flex; align-items: flex-start; padding: 11px 0 0 117px; border: 0; border-radius: 10px; background: var(--primary); color: white; cursor: pointer; }
+.login-button span { width: 107px; height: 33px; font-size: 24px; font-weight: 510; line-height: 33px; text-align: left; }
+.account-prompt { margin: 15px 0 0 65px; width: 216px; height: 26px; font-size: 16px; font-weight: 510; line-height: 26px; white-space: nowrap; }
+.feedback { margin-top: 16px; font-size: 14px; line-height: 20px; }
+:focus-visible { outline: 2px solid #1265b8; outline-offset: 3px; }
+.not-found { padding: 32px; }
+@media (max-width: 380px) {
+  h1 { margin-left: 24px; font-size: 40px; width: calc(100% - 24px); }
+  .intro { margin-left: 28px; width: calc(100% - 52px); }
+  .login-form { margin-left: 28px; width: calc(100% - 56px); }
+  .forgot-password { align-self: flex-end; margin-left: 0; }
+  .login-button { justify-content: center; padding-left: 0; }
+  .login-button span { width: auto; }
+  .account-prompt { align-self: center; margin-left: 0; width: auto; }
+}
